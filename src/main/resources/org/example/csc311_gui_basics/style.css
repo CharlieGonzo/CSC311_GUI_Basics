@@ -1,0 +1,8 @@
+.label{
+    -fx-text-fill: green;
+}
+
+.label:hover{
+    -fx-text-fill: red;
+}
+
